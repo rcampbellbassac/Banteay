@@ -1,6 +1,6 @@
 # Banteay បន្ទាយ
 
-**A free traditional display font for Lao, Thai, Khmer and English.** Free and open source under the [SIL Open Font License 1.1](OFL.txt). **Status: beta (version 0.100).**
+**A free traditional display font for Lao, Thai, Khmer and English.** Free and open source under the [SIL Open Font License 1.1](OFL.txt). **Status: beta (version 0.110).**
 
 [Try it online](https://rcampbellbassac.github.io/Banteay/) · [Download](https://github.com/rcampbellbassac/Banteay/releases/latest/download/Banteay.zip) · [ລາວ](#ລາວ) · [ไทย](#ไทย) · [ខ្មែរ](#ខ្មែរ)
 
@@ -26,7 +26,7 @@ For websites, use the WOFF2 file.
 
 ## License and credits
 
-Designed by Robert Martin Campbell. Letters derived from Noto Sans Lao, Noto Sans Thai, Noto Sans Khmer and Noto Sans by the Noto Project Authors. Free to use, share and change under the SIL Open Font License 1.1, including for commercial work. See [FONTLOG.txt](FONTLOG.txt).
+Designed by Robert Martin Campbell. Letters derived from Noto Sans Lao Looped, Noto Sans Thai Looped, Noto Sans Khmer and Noto Sans by the Noto Project Authors. Free to use, share and change under the SIL Open Font License 1.1, including for commercial work. See [FONTLOG.txt](FONTLOG.txt).
 
 ---
 
@@ -34,9 +34,9 @@ Designed by Robert Martin Campbell. Letters derived from Noto Sans Lao, Noto San
 
 **ຟອນພາດຫົວແບບດັ້ງເດີມຟຣີ ສຳລັບພາສາລາວ, ໄທ, ຂະເໝນ ແລະ ອັງກິດ.**
 
-ຊື່ Banteay (បន្ទាយ) ໝາຍເຖິງປ້ອມປາການ ຫຼື ຜາສາດ ເຊັ່ນ ບັນທາຍສີ (Banteay Srei) ເປັນອັກສອນຄລາສສິກທີ່ເນັ້ນເສັ້ນຕັ້ງ. ຕົວອັກສອນຖືກວາດດ້ວຍການຈຳລອງອັກສອນຄລາສສິກເນັ້ນເສັ້ນຕັ້ງບົນໂຄງສ້າງຟອນ Noto ແບບບາງ ໂດຍໄດ້ແຮງບັນດານໃຈຈາກ Moul, Bokor ແລະ Noto Serif.
+ຊື່ Banteay (បន្ទាយ) ໝາຍເຖິງປ້ອມປາການ ຫຼື ຜາສາດ ເຊັ່ນ ບັນທາຍສີ (Banteay Srei) ເປັນອັກສອນຄລາສສິກທີ່ເນັ້ນເສັ້ນຕັ້ງ. ຕົວອັກສອນຖືກແຕ້ມດ້ວຍການຈຳລອງອັກສອນຄລາສສິກເນັ້ນເສັ້ນຕັ້ງເທິງໂຄງສ້າງຟອນ Noto ແບບບາງ ໂດຍໄດ້ແຮງບັນດານໃຈຈາກ Moul, Bokor ແລະ Noto Serif.
 
-> ຟອນນີ້ຍັງຢູ່ໃນລຸ້ນທົດລອງ ໂດຍສ້າງຈາກຟອນ Noto ດ້ວຍການຈຳລອງລາຍເສັ້ນປາກກາ ຫຼື ຟອຍທາສີ ຕົວອັກສອນບາງຕົວຈຶ່ງຍັງຕ້ອງປັບແຕ່ງເພີ່ມເຕີມ ຄຳແນະນຳຂອງທ່ານຈະຊ່ວຍໃຫ້ຟອນນີ້ດີຂຶ້ນ.
+> ຟອນນີ້ຍັງຢູ່ໃນລຸ້ນທົດລອງ ໂດຍສ້າງຈາກຟອນ Noto ດ້ວຍການຈຳລອງລາຍເສັ້ນປາກກາ ຫຼື ພູ່ກັນ ຕົວອັກສອນບາງຕົວຈຶ່ງຍັງຕ້ອງປັບແຕ່ງເພີ່ມເຕີມ ຄຳແນະນຳຂອງທ່ານຈະຊ່ວຍໃຫ້ຟອນນີ້ດີຂຶ້ນ.
 
 1. ດາວໂຫຼດໄຟລ໌ zip ຈາກລຸ້ນຫຼ້າສຸດ.
 2. ແຕກໄຟລ໌ zip ແລ້ວເປີດໄຟລ໌ TTF.
@@ -50,7 +50,7 @@ Designed by Robert Martin Campbell. Letters derived from Noto Sans Lao, Noto San
 
 ## ไทย
 
-**ฟอนต์พาดหัวแนวอนุรักษ์นิยมฟรี สำหรับภาษาลาว ไทย เขมร และอังกฤษ**
+**ฟอนต์พาดหัวแนวดั้งเดิมฟรี สำหรับภาษาลาว ไทย เขมร และอังกฤษ**
 
 ชื่อ Banteay (បន្ទាយ) หมายถึงป้อมปราการ เช่น ปราสาทบันทายศรี (Banteay Srei) เป็นอักษรคลาสสิกที่เน้นน้ำหนักเส้นตั้ง ตัวอักษรวาดขึ้นด้วยการจำลองอักษรคลาสสิกเน้นเส้นตั้งบนโครงสร้างฟอนต์ Noto แบบบาง ได้แรงบันดาลใจจาก Moul, Bokor และ Noto Serif
 
